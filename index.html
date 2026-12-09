@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENNOHAIRSTYLE — Salon de Coiffure & Boutique de Perruques | Yaoundé</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-serif-luxury { font-family: 'Cormorant Garamond', serif; }
+    .bg-rose-gradient {
+      background: linear-gradient(135deg, #fff5f8 0%, #fce7f3 50%, #fdf2f8 100%);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #be185d 0%, #831843 100%);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #9d174d 0%, #701a75 100%);
+    }
+  </style>
+</head>
+<body class="bg-[#fffafc] text-stone-800 antialiased selection:bg-pink-700 selection:text-white">
+
+  <!-- BANDEAU INFO HAUT -->
+  <div class="bg-stone-950 text-pink-100 text-xs py-2.5 px-4 text-center tracking-wide">
+    <span class="font-semibold text-pink-400">YAOUNDÉ</span> • Marché Elig Edzoa, face Sinomart, Boutique 46 • 
+    <a href="tel:+237694258510" class="underline hover:text-white ml-1">694 258 510</a>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-pink-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <!-- Identité -->
+      <a href="#" class="flex flex-col">
+        <span class="font-serif-luxury text-2xl sm:text-3xl font-bold tracking-wider text-stone-900 leading-none">
+          ENNO<span class="text-pink-700">HAIRSTYLE</span>
+        </span>
+        <span class="text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-1">Salon & Boutique • Yaoundé</span>
+      </a>
+
+      <!-- Menu -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+        <a href="#prestations" class="hover:text-pink-700 transition">Tarifs & Soins</a>
+        <a href="#perruques" class="hover:text-pink-700 transition">Perruques & Offre Pro</a>
+        <a href="#domicile" class="hover:text-pink-700 transition">À Domicile</a>
+        <a href="#horaires" class="hover:text-pink-700 transition">Horaires & Accès</a>
+      </nav>
+
+      <!-- Bouton Réservation -->
+      <a href="#reservation" class="btn-primary text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-md shadow-pink-900/15 transition flex items-center gap-2">
+        <i data-lucide="calendar-heart" class="w-4 h-4"></i> Réserver
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="bg-rose-gradient pt-16 pb-20 sm:pt-24 sm:pb-28 px-4 border-b border-pink-100 relative overflow-hidden">
+    <div class="max-w-5xl mx-auto text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-pink-200 text-pink-800 text-xs font-semibold shadow-sm mb-6">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-pink-600"></i> Salon Moderne & Boutique de Perruques à Yaoundé
+      </div>
+
+      <h1 class="font-serif-luxury text-4xl sm:text-6xl lg:text-7xl font-bold text-stone-900 leading-[1.08] mb-6">
+        Des cheveux qui parlent,<br>
+        <span class="italic text-pink-700">un look qui inspire.</span>
+      </h1>
+
+      <p class="text-base sm:text-lg text-stone-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+        Sublimez votre beauté au cœur d'Elig Edzoa : Silk Press, Lissage Brésilien, traitement et vente de perruques haut de gamme, maquillage professionnel et prestations à domicile.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#reservation" class="w-full sm:w-auto btn-primary text-white px-8 py-4 rounded-full font-semibold text-sm shadow-lg shadow-pink-900/20 transition flex items-center justify-center gap-2">
+          Prendre rendez-vous sur WhatsApp <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#prestations" class="w-full sm:w-auto bg-white hover:bg-pink-50 text-stone-800 border border-pink-200 px-8 py-4 rounded-full font-semibold text-sm transition flex items-center justify-center">
+          Consulter la carte des tarifs
+        </a>
+      </div>
+
+      <!-- Infos clés rapides -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto mt-14">
+        <div class="bg-white/80 backdrop-blur p-4 rounded-2xl border border-pink-100 flex items-center justify-center gap-3">
+          <i data-lucide="map-pin" class="w-5 h-5 text-pink-700 shrink-0"></i>
+          <div class="text-left">
+            <p class="text-xs font-bold text-stone-900">Elig Edzoa, Yaoundé</p>
+            <p class="text-[11px] text-stone-500">Face Sinomart, Boutique 46</p>
+          </div>
+        </div>
+
+        <div class="bg-white/80 backdrop-blur p-4 rounded-2xl border border-pink-100 flex items-center justify-center gap-3">
+          <i data-lucide="clock" class="w-5 h-5 text-pink-700 shrink-0"></i>
+          <div class="text-left">
+            <p class="text-xs font-bold text-stone-900">Ouvert 7j / 7</p>
+            <p class="text-[11px] text-stone-500">Lun-Sam 8h-17h30 • Dim 12h-17h</p>
+          </div>
+        </div>
+
+        <div class="bg-white/80 backdrop-blur p-4 rounded-2xl border border-pink-100 flex items-center justify-center gap-3">
+          <i data-lucide="crown" class="w-5 h-5 text-pink-700 shrink-0"></i>
+          <div class="text-left">
+            <p class="text-xs font-bold text-stone-900">Offre Spéciale Perruques</p>
+            <p class="text-[11px] text-stone-500">Tarif préférentiel dès 5 pièces</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRILLE DES PRESTATIONS & TARIFS -->
+  <section id="prestations" class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-pink-700">Carte des Services</span>
+      <h2 class="font-serif-luxury text-3xl sm:text-5xl font-bold text-stone-900 mt-2">Nos Prestations & Tarifs</h2>
+      <p class="text-sm text-stone-500 mt-3">Des soins capillaires experts et une mise en beauté adaptée à chaque longueur et style.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Carte 1 : Coiffure & Lissage -->
+      <div class="bg-white p-8 rounded-3xl border border-pink-100 shadow-sm">
+        <div class="flex items-center gap-3 mb-6 pb-4 border-b border-pink-50">
+          <div class="w-10 h-10 rounded-full bg-pink-100 text-pink-700 flex items-center justify-center">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-serif-luxury text-2xl font-bold text-stone-900">Silk Press & Lissage Brésilien</h3>
+        </div>
+
+        <div class="space-y-4 text-sm">
+          <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2.5">
+            <div>
+              <p class="font-semibold text-stone-800">Silk Press Cheveux Courts</p>
+              <p class="text-xs text-stone-400">Longueur 1 à 15 cm</p>
+            </div>
+            <span class="font-bold text-pink-700">15 000 FCFA</span>
+          </div>
+
+          <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2.5">
+            <div>
+              <p class="font-semibold text-stone-800">Silk Press Cheveux Mi-Longs</p>
+              <p class="text-xs text-stone-400">Longueur 16 à 25 cm</p>
+            </div>
+            <span class="font-bold text-pink-700">25 000 FCFA</span>
+          </div>
+
+          <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2.5">
+            <div>
+              <p class="font-semibold text-stone-800">Silk Press Cheveux Longs</p>
+              <p class="text-xs text-stone-400">Longueur 26 cm et +</p>
+            </div>
+            <span class="font-bold text-pink-700">35 000 FCFA</span>
+          </div>
+
+          <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2.5">
+            <div>
+              <p class="font-semibold text-stone-800">Lissage Brésilien Cheveux Courts</p>
+              <p class="text-xs text-stone-400">Longueur 1 à 15 cm</p>
+            </div>
+            <span class="font-bold text-pink-700">40 000 FCFA</span>
+          </div>
+
+          <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2.5">
+            <div>
+              <p class="font-semibold text-stone-800">Lissage Brésilien Cheveux Mi-Longs</p>
+              <p class="text-xs text-stone-400">Longueur 16 à 25 cm</p>
+            </div>
+            <span class="font-bold text-pink-700">60 000 FCFA</span>
+          </div>
+
+          <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2.5">
+            <div>
+              <p class="font-semibold text-stone-800">Lissage Brésilien Cheveux Longs</p>
+              <p class="text-xs text-stone-400">Longueur 26 cm et +</p>
+            </div>
+            <span class="font-bold text-pink-700">70 000 FCFA</span>
+          </div>
+
+          <div class="flex justify-between items-center pt-1">
+            <p class="font-semibold text-stone-800">Retouche & Styling (Boucles)</p>
+            <span class="text-xs font-semibold bg-pink-50 text-pink-700 px-3 py-1 rounded-full">Sur devis / Salon</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carte 2 : Coloration, Makeup & Domicile -->
+      <div class="space-y-8">
+        <!-- Coloration & Makeup -->
+        <div class="bg-white p-8 rounded-3xl border border-pink-100 shadow-sm">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b border-pink-50">
+            <div class="w-10 h-10 rounded-full bg-pink-100 text-pink-700 flex items-center justify-center">
+              <i data-lucide="palette" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-luxury text-2xl font-bold text-stone-900">Coloration & Makeup</h3>
+          </div>
+
+          <div class="space-y-3.5 text-sm">
+            <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2">
+              <span class="font-medium text-stone-700">Décoloration (à partir de)</span>
+              <span class="font-bold text-pink-700">10 000 FCFA</span>
+            </div>
+            <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2">
+              <span class="font-medium text-stone-700">Coloration (à partir de)</span>
+              <span class="font-bold text-pink-700">15 000 FCFA</span>
+            </div>
+            <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2">
+              <span class="font-medium text-stone-700">Makeup Nude</span>
+              <span class="font-bold text-pink-700">5 000 FCFA</span>
+            </div>
+            <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2">
+              <span class="font-medium text-stone-700">Makeup Softglam</span>
+              <span class="font-bold text-pink-700">8 000 FCFA</span>
+            </div>
+            <div class="flex justify-between items-center border-b border-dashed border-stone-200 pb-2">
+              <span class="font-medium text-stone-700">Makeup Soirée</span>
+              <span class="font-bold text-pink-700">10 000 FCFA</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="font-medium text-stone-700">Ajout Faux Cils</span>
+              <span class="font-bold text-pink-700">1 000 FCFA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prestations à domicile -->
+        <div id="domicile" class="bg-stone-900 text-white p-8 rounded-3xl shadow-md">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-pink-600/20 text-pink-400 flex items-center justify-center">
+              <i data-lucide="home" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-serif-luxury text-2xl font-bold">Prestations à Domicile</h3>
+              <p class="text-xs text-stone-400">Déplacement dans Yaoundé</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 text-sm mt-5">
+            <div class="flex justify-between items-center border-b border-stone-800 pb-2.5">
+              <span class="text-stone-300">Coiffure (supplément sur tarif de base)</span>
+              <span class="font-bold text-pink-400">+ 15 000 FCFA</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-stone-300">Makeup (supplément sur tarif de base)</span>
+              <span class="font-bold text-pink-400">+ 10 000 FCFA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOUTIQUE & TRAITEMENT DES PERRUQUES -->
+  <section id="perruques" class="py-20 bg-pink-50/70 border-y border-pink-100 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-pink-700">Boutique & Entretien</span>
+          <h2 class="font-serif-luxury text-3xl sm:text-5xl font-bold text-stone-900 mt-2 mb-4">
+            Vente & Traitement de Perruques
+          </h2>
+          <p class="text-sm sm:text-base text-stone-600 leading-relaxed mb-6">
+            Redonnez éclat, souplesse et brillance à vos perruques grâce à nos soins spécialisés selon la longueur (T8 à T20, T20 à T36, T38+), ou découvrez nos modèles disponibles en boutique à Elig Edzoa.
+          </p>
+
+          <!-- Encart Offre Dégressive -->
+          <div class="bg-white p-6 rounded-2xl border-l-4 border-pink-700 shadow-sm mb-6">
+            <div class="flex items-start gap-3">
+              <i data-lucide="badge-percent" class="w-6 h-6 text-pink-700 shrink-0 mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-stone-900 text-sm">Avantage Lot / Revendeuses</h4>
+                <p class="text-xs text-stone-600 mt-1">
+                  <strong>À partir de 5 perruques</strong>, profitez d'un tarif préférentiel exceptionnel de <strong>5 000 FCFA</strong> par perruque sur le traitement !
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#reservation" class="btn-primary text-white px-7 py-3.5 rounded-full text-sm font-semibold inline-flex items-center gap-2 shadow-md">
+            Demander le catalogue perruques <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Cartes Tailles Traitement -->
+        <div class="lg:col-span-6 grid sm:grid-cols-3 gap-4">
+          <div class="bg-white p-6 rounded-2xl border border-pink-100 text-center shadow-sm">
+            <span class="inline-block px-3 py-1 bg-pink-50 text-pink-700 text-xs font-bold rounded-full mb-3">Longueur Courte</span>
+            <h4 class="font-serif-luxury text-2xl font-bold text-stone-900">T8 à T20</h4>
+            <p class="text-xs text-stone-500 mt-2">Soin complet, lavage, hydratation & coiffage</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border-2 border-pink-600 text-center shadow-md relative">
+            <span class="inline-block px-3 py-1 bg-pink-700 text-white text-xs font-bold rounded-full mb-3">Longueur Moyenne</span>
+            <h4 class="font-serif-luxury text-2xl font-bold text-stone-900">T20 à T36</h4>
+            <p class="text-xs text-stone-500 mt-2">Soin profond, démêlage doux & brushing soyeux</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-pink-100 text-center shadow-sm">
+            <span class="inline-block px-3 py-1 bg-pink-50 text-pink-700 text-xs font-bold rounded-full mb-3">Extra Longue</span>
+            <h4 class="font-serif-luxury text-2xl font-bold text-stone-900">T38 +</h4>
+            <p class="text-xs text-stone-500 mt-2">Entretien haute précision & finition brillante</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉSERVATION & HORAIRES -->
+  <section id="reservation" class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div id="horaires" class="grid lg:grid-cols-2 gap-12 items-start">
+      <!-- Infos Salon -->
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-pink-700">Nous Rendre Visite</span>
+        <h2 class="font-serif-luxury text-3xl sm:text-5xl font-bold text-stone-900 mt-2 mb-6">
+          Horaires & Localisation
+        </h2>
+        <p class="text-sm text-stone-600 mb-8 leading-relaxed">
+          Notre équipe vous accueille tous les jours dans un cadre moderne et chaleureux au cœur de Yaoundé.
+        </p>
+
+        <div class="space-y-4">
+          <div class="bg-white p-5 rounded-2xl border border-pink-100 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-pink-50 text-pink-700 flex items-center justify-center shrink-0">
+              <i data-lucide="calendar" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-sm">Lundi à Samedi</h4>
+              <p class="text-xs text-stone-500 mt-0.5">08h00 — 17h30</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-2xl border border-pink-100 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-pink-50 text-pink-700 flex items-center justify-center shrink-0">
+              <i data-lucide="sun" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-sm">Dimanche</h4>
+              <p class="text-xs text-stone-500 mt-0.5">12h00 — 17h00</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-2xl border border-pink-100 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-pink-50 text-pink-700 flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-sm">Adresse — Yaoundé</h4>
+              <p class="text-xs text-stone-500 mt-0.5">Marché Elig Edzoa, face Sinomart, Boutique 46</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire de réservation WhatsApp -->
+      <div class="bg-white p-8 sm:p-10 rounded-3xl border border-pink-100 shadow-lg shadow-pink-900/5">
+        <h3 class="font-serif-luxury text-3xl font-bold text-stone-900 mb-2">Réserver votre créneau</h3>
+        <p class="text-xs text-stone-500 mb-6">Choisissez votre prestation et envoyez directement votre demande sur le WhatsApp du salon.</p>
+
+        <form id="bookingForm" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-stone-700 mb-1.5">Votre nom</label>
+            <input type="text" id="clientName" required placeholder="Ex: Marie Claire"
+                   class="w-full px-4 py-3 rounded-xl bg-pink-50/40 border border-pink-200 text-sm focus:outline-none focus:border-pink-600">
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-stone-700 mb-1.5">Prestation souhaitée</label>
+            <select id="serviceSelect"
+                    class="w-full px-4 py-3 rounded-xl bg-pink-50/40 border border-pink-200 text-sm focus:outline-none focus:border-pink-600">
+              <option value="Silk Press (15 000 - 35 000 F)">Silk Press (15 000 - 35 000 F)</option>
+              <option value="Lissage Brésilien (40 000 - 70 000 F)">Lissage Brésilien (40 000 - 70 000 F)</option>
+              <option value="Achat / Traitement de Perruques">Achat / Traitement de Perruques</option>
+              <option value="Coloration / Décoloration">Coloration / Décoloration</option>
+              <option value="Makeup (Nude / Softglam / Soirée)">Makeup (Nude / Softglam / Soirée)</option>
+              <option value="Prestation à Domicile">Prestation à Domicile</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1.5">Lieu</label>
+              <select id="locationSelect"
+                      class="w-full px-4 py-3 rounded-xl bg-pink-50/40 border border-pink-200 text-sm focus:outline-none focus:border-pink-600">
+                <option value="Au Salon (Elig Edzoa)">Au Salon (Elig Edzoa)</option>
+                <option value="À Domicile (Yaoundé)">À Domicile (Yaoundé)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1.5">Jour / Heure souhaités</label>
+              <input type="text" id="dateInput" placeholder="Ex: Samedi 14h"
+                     class="w-full px-4 py-3 rounded-xl bg-pink-50/40 border border-pink-200 text-sm focus:outline-none focus:border-pink-600">
+            </div>
+          </div>
+
+          <button type="submit"
+                  class="w-full btn-primary text-white py-4 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-md mt-2">
+            <i data-lucide="send" class="w-4 h-4"></i> Envoyer sur WhatsApp (694 258 510)
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-stone-950 text-stone-400 py-10 px-4 text-center text-xs">
+    <p class="font-serif-luxury text-xl text-white tracking-wider mb-2">ENNOHAIRSTYLE</p>
+    <p>Marché Elig Edzoa, face Sinomart, Boutique 46 — Yaoundé • Tél : +237 694 258 510</p>
+    <p class="text-[11px] text-stone-600 mt-4">Maquette de démonstration conçue par AMK SERVICE</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value;
+      const service = document.getElementById('serviceSelect').value;
+      const location = document.getElementById('locationSelect').value;
+      const date = document.getElementById('dateInput').value || 'À définir';
+
+      const msg = `Bonjour ENNOHAIRSTYLE,%0A%0A*Nom :* ${encodeURIComponent(name)}%0A*Prestation :* ${encodeURIComponent(service)}%0A*Lieu :* ${encodeURIComponent(location)}%0A*Créneau souhaité :* ${encodeURIComponent(date)}`;
+      window.open(`https://wa.me/237694258510?text=${msg}`, '_blank');
+    });
+  </script>
+</body>
+</html>
