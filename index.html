@@ -29,18 +29,18 @@
     <a href="tel:+237694258510" class="underline hover:text-white ml-1">694 258 510</a>
   </div>
 
-  <!-- NAVIGATION -->
-  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-pink-100">
+  <!-- NAVIGATION RESPONSIVE (PC + MOBILE) -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-pink-100">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
       <!-- Identité -->
       <a href="#" class="flex flex-col">
-        <span class="font-serif-luxury text-2xl sm:text-3xl font-bold tracking-wider text-stone-900 leading-none">
+        <span class="font-serif-luxury text-xl sm:text-3xl font-bold tracking-wider text-stone-900 leading-none">
           ENNO<span class="text-pink-700">HAIRSTYLE</span>
         </span>
-        <span class="text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-1">Salon & Boutique • Yaoundé</span>
+        <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-stone-500 mt-1">Salon & Boutique • Yaoundé</span>
       </a>
 
-      <!-- Menu -->
+      <!-- Menu Desktop -->
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
         <a href="#prestations" class="hover:text-pink-700 transition">Tarifs & Soins</a>
         <a href="#perruques" class="hover:text-pink-700 transition">Perruques & Offre Pro</a>
@@ -48,10 +48,28 @@
         <a href="#horaires" class="hover:text-pink-700 transition">Horaires & Accès</a>
       </nav>
 
-      <!-- Bouton Réservation -->
-      <a href="#reservation" class="btn-primary text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-md shadow-pink-900/15 transition flex items-center gap-2">
-        <i data-lucide="calendar-heart" class="w-4 h-4"></i> Réserver
-      </a>
+      <!-- Actions Droite : Bouton Réserver + Bouton Menu Mobile -->
+      <div class="flex items-center gap-2.5">
+        <a href="#reservation" class="btn-primary text-white px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-md shadow-pink-900/15 transition flex items-center gap-1.5">
+          <i data-lucide="calendar-heart" class="w-4 h-4"></i> Réserver
+        </a>
+
+        <!-- Bouton Hamburger visible uniquement sur téléphone -->
+        <button id="mobileMenuBtn" type="button" aria-label="Ouvrir le menu"
+                class="md:hidden p-2.5 rounded-xl border border-pink-200 text-stone-800 hover:bg-pink-50 transition">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- MENU DÉROULANT MOBILE -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 pt-3 pb-6 shadow-xl">
+      <nav class="flex flex-col space-y-3 text-sm font-semibold text-stone-700">
+        <a href="#prestations" class="mobile-link py-2 px-3 rounded-xl hover:bg-pink-50 hover:text-pink-700 transition">Tarifs & Soins</a>
+        <a href="#perruques" class="mobile-link py-2 px-3 rounded-xl hover:bg-pink-50 hover:text-pink-700 transition">Perruques & Offre Pro</a>
+        <a href="#domicile" class="mobile-link py-2 px-3 rounded-xl hover:bg-pink-50 hover:text-pink-700 transition">Prestations à Domicile</a>
+        <a href="#horaires" class="mobile-link py-2 px-3 rounded-xl hover:bg-pink-50 hover:text-pink-700 transition">Horaires & Accès</a>
+      </nav>
     </div>
   </header>
 
@@ -410,6 +428,22 @@
   <script>
     lucide.createIcons();
 
+    // Gestion du menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Redirection réservation WhatsApp
     document.getElementById('bookingForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const name = document.getElementById('clientName').value;
